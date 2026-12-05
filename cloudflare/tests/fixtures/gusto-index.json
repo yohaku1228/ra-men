@@ -1,246 +1,246 @@
 {
-	"list": [
-		{
-			"menu_type_id": "10",
-			"menu_type": "おすすめメニュー",
-			"offer_time": "10:30～",
-			"offer_note": "店舗により内容・価格が異なる場合がございます。(販売していない店舗もございます。）<li>22時以降のご注文には、深夜料金として10％加算させていただきます。",
-			"category_list": [
-				{
-					"category_id": "234",
-					"image": "/gusto/menu/json/category/234.webp",
-					"name": "あったか鍋グルメ／もつ鍋／スープカレー"
-				},
-				{
-					"category_id": "184",
-					"image": "/gusto/menu/json/category/184.webp",
-					"name": "博多明太グルメ"
-				},
-				{
-					"category_id": "110",
-					"image": "/gusto/menu/json/category/110.webp",
-					"name": "マロンデザート"
-				}
-			]
-		},
-		{
-			"menu_type_id": "100",
-			"menu_type": "ハンバーグ／チキン／ステーキ／から好し",
-			"offer_time": "10:30～",
-			"offer_note": "店舗により内容・価格が異なる場合がございます。(販売していない店舗もございます。）<li>22時以降のご注文には、深夜料金として10％加算させていただきます。",
-			"category_list": [
-				{
-					"category_id": "140",
-					"image": "/gusto/menu/json/category/140.webp",
-					"name": "ハンバーグ／ステーキ"
-				},
-				{
-					"category_id": "160",
-					"image": "/gusto/menu/json/category/160.webp",
-					"name": "チーズIN／チキン"
-				},
-				{
-					"category_id": "440",
-					"image": "/gusto/menu/json/category/440.webp",
-					"name": "から好しのからあげ"
-				},
-				{
-					"category_id": "210",
-					"image": "/gusto/menu/json/category/210.webp",
-					"name": "お得なセット／単品ライス"
-				},
-				{
-					"category_id": "971",
-					"image": "/gusto/menu/json/category/971.webp",
-					"name": "トッピング"
-				}
-			]
-		},
-		{
-			"menu_type_id": "36",
-			"menu_type": "麺／和膳／ピザ／パスタ",
-			"offer_time": "10:30～",
-			"offer_note": "店舗により内容・価格が異なる場合がございます。(販売していない店舗もございます。）<li>22時以降のご注文には、深夜料金として10％加算させていただきます。",
-			"category_list": [
-				{
-					"category_id": "150",
-					"image": "/gusto/menu/json/category/150.webp",
-					"name": "麺／うどん"
-				},
-				{
-					"category_id": "253",
-					"image": "/gusto/menu/json/category/253.webp",
-					"name": "ガスト食堂"
-				},
-				{
-					"category_id": "172",
-					"image": "/gusto/menu/json/category/172.webp",
-					"name": "和膳／丼"
-				},
-				{
-					"category_id": "190",
-					"image": "/gusto/menu/json/category/190.webp",
-					"name": "生パスタ／ライトミール"
-				},
-				{
-					"category_id": "210",
-					"image": "/gusto/menu/json/category/210.webp",
-					"name": "お得なセット／単品ライス"
-				},
-				{
-					"category_id": "971",
-					"image": "/gusto/menu/json/category/971.webp",
-					"name": "トッピング"
-				}
-			]
-		},
-		{
-			"menu_type_id": "41",
-			"menu_type": "ハッピーアワー",
-			"offer_time": "平日10:30～18:00限定（土・日・祝を除く）",
-			"offer_note": "店舗により内容・価格が異なる場合がございます。(販売していない店舗もございます。）<li>20歳未満のお客様へのアルコールの販売はお断りいたします。<li>お車・自転車等を運転されるお客様へのアルコールの販売はお断りいたします。",
-			"category_list": [
-				{
-					"category_id": "260",
-					"image": "/gusto/menu/json/category/260.webp",
-					"name": "ハッピーアワー"
-				}
-			]
-		},
-		{
-			"menu_type_id": "40",
-			"menu_type": "アルコール／サラダ／小さなおかず／スープ",
-			"offer_time": "10:30～",
-			"offer_note": "店舗により内容・価格が異なる場合がございます。(販売していない店舗もございます。）<li>22時以降のご注文には、深夜料金として10％加算させていただきます。",
-			"category_list": [
-				{
-					"category_id": "220",
-					"image": "/gusto/menu/json/category/220.webp",
-					"name": "アルコール"
-				},
-				{
-					"category_id": "120",
-					"image": "/gusto/menu/json/category/120.webp",
-					"name": "小さなおかず"
-				},
-				{
-					"category_id": "130",
-					"image": "/gusto/menu/json/category/130.webp",
-					"name": "サラダ／スープ"
-				}
-			]
-		},
-		{
-			"menu_type_id": "60",
-			"menu_type": "デザート／ドリンク",
-			"offer_time": "10:30～",
-			"offer_note": "一部店舗ではソフトクリームをバニラアイスで提供しています。<li>店舗により内容・価格・販売時間が異なる場合がございます。(販売していない店舗もございます。）<li>22時以降のご注文には、深夜料金として10％加算させていただきます。",
-			"category_list": [
-				{
-					"category_id": "200",
-					"image": "/gusto/menu/json/category/200.webp",
-					"name": "サンデー／ゼリー"
-				},
-				{
-					"category_id": "205",
-					"image": "/gusto/menu/json/category/205.webp",
-					"name": "パンケーキ／ミニデザート"
-				},
-				{
-					"category_id": "240",
-					"image": "/gusto/menu/json/category/240.webp",
-					"name": "ドリンク"
-				},
-				{
-					"category_id": "972",
-					"image": "/gusto/menu/json/category/972.webp",
-					"name": "デザート／トッピング"
-				}
-			]
-		},
-		{
-			"menu_type_id": "80",
-			"menu_type": "お子様／ジュニアメニュー",
-			"offer_time": "10:30～",
-			"offer_note": "店舗により内容・価格が異なる場合がございます。(販売していない店舗もございます。）<li>22時以降のご注文には、深夜料金として10％加算させていただきます。",
-			"category_list": [
-				{
-					"category_id": "270",
-					"image": "/gusto/menu/json/category/270.webp",
-					"name": "キッズ／お子様メニュー"
-				},
-				{
-					"category_id": "280",
-					"image": "/gusto/menu/json/category/280.webp",
-					"name": "低アレルゲンメニュー"
-				},
-				{
-					"category_id": "284",
-					"image": "/gusto/menu/json/category/284.webp",
-					"name": "ラッキーセット"
-				},
-				{
-					"category_id": "973",
-					"image": "/gusto/menu/json/category/973.webp",
-					"name": "お子様メニュー／トッピング"
-				}
-			]
-		},
-		{
-			"menu_type_id": "108",
-			"menu_type": "ランチ",
-			"offer_time": "10:30～",
-			"offer_note": "店舗により内容・価格が異なる場合がございます。(販売していない店舗もございます。）<li>22時以降のご注文には、深夜料金として10％加算させていただきます。",
-			"category_list": [
-				{
-					"category_id": "290",
-					"image": "/gusto/menu/json/category/290.webp",
-					"name": "ランチ／日替わり／グリル／ライトミール"
-				},
-				{
-					"category_id": "292",
-					"image": "/gusto/menu/json/category/292.webp",
-					"name": "ランチ特別価格"
-				},
-				{
-					"category_id": "291",
-					"image": "/gusto/menu/json/category/291.webp",
-					"name": "ランチセットドリンクバー"
-				}
-			]
-		},
-		{
-			"menu_type_id": "200",
-			"menu_type": "モーニング",
-			"offer_time": "OPEN～10:30　店舗により内容・価格・販売時間が異なる場合がございます。(販売していない店舗もございます。)",
-			"offer_note": "店舗により内容・価格・販売時間が異なる場合がございます。(販売していない店舗もございます。）<li>20歳未満のお客様へのアルコールの販売はお断りいたします。<li>お車・自転車等を運転されるお客様へのアルコールの販売はお断りいたします。",
-			"category_list": [
-				{
-					"category_id": "400",
-					"image": "/gusto/menu/json/category/400.webp",
-					"name": "洋風モーニング"
-				},
-				{
-					"category_id": "390",
-					"image": "/gusto/menu/json/category/390.webp",
-					"name": "和風モーニング"
-				},
-				{
-					"category_id": "410",
-					"image": "/gusto/menu/json/category/410.webp",
-					"name": "単品／お子さま"
-				},
-				{
-					"category_id": "420",
-					"image": "/gusto/menu/json/category/420.webp",
-					"name": "追加"
-				},
-				{
-					"category_id": "430",
-					"image": "/gusto/menu/json/category/430.webp",
-					"name": "デザート／ドリンク"
-				}
-			]
-		}
-	]
+  "list": [
+    {
+      "menu_type_id": "10",
+      "menu_type": "おすすめメニュー",
+      "offer_time": "10:30～",
+      "offer_note": "店舗により内容・価格が異なる場合がございます。(販売していない店舗もございます。）<li>22時以降のご注文には、深夜料金として10％加算させていただきます。",
+      "category_list": [
+        {
+          "category_id": "234",
+          "image": "/gusto/menu/json/category/234.webp",
+          "name": "あったか鍋グルメ／もつ鍋／スープカレー"
+        },
+        {
+          "category_id": "184",
+          "image": "/gusto/menu/json/category/184.webp",
+          "name": "博多明太グルメ"
+        },
+        {
+          "category_id": "110",
+          "image": "/gusto/menu/json/category/110.webp",
+          "name": "マロンデザート"
+        }
+      ]
+    },
+    {
+      "menu_type_id": "100",
+      "menu_type": "ハンバーグ／チキン／ステーキ／から好し",
+      "offer_time": "10:30～",
+      "offer_note": "店舗により内容・価格が異なる場合がございます。(販売していない店舗もございます。）<li>22時以降のご注文には、深夜料金として10％加算させていただきます。",
+      "category_list": [
+        {
+          "category_id": "140",
+          "image": "/gusto/menu/json/category/140.webp",
+          "name": "ハンバーグ／ステーキ"
+        },
+        {
+          "category_id": "160",
+          "image": "/gusto/menu/json/category/160.webp",
+          "name": "チーズIN／チキン"
+        },
+        {
+          "category_id": "440",
+          "image": "/gusto/menu/json/category/440.webp",
+          "name": "から好しのからあげ"
+        },
+        {
+          "category_id": "210",
+          "image": "/gusto/menu/json/category/210.webp",
+          "name": "お得なセット／単品ライス"
+        },
+        {
+          "category_id": "971",
+          "image": "/gusto/menu/json/category/971.webp",
+          "name": "トッピング"
+        }
+      ]
+    },
+    {
+      "menu_type_id": "36",
+      "menu_type": "麺／和膳／ピザ／パスタ",
+      "offer_time": "10:30～",
+      "offer_note": "店舗により内容・価格が異なる場合がございます。(販売していない店舗もございます。）<li>22時以降のご注文には、深夜料金として10％加算させていただきます。",
+      "category_list": [
+        {
+          "category_id": "150",
+          "image": "/gusto/menu/json/category/150.webp",
+          "name": "麺／うどん"
+        },
+        {
+          "category_id": "253",
+          "image": "/gusto/menu/json/category/253.webp",
+          "name": "ガスト食堂"
+        },
+        {
+          "category_id": "172",
+          "image": "/gusto/menu/json/category/172.webp",
+          "name": "和膳／丼"
+        },
+        {
+          "category_id": "190",
+          "image": "/gusto/menu/json/category/190.webp",
+          "name": "生パスタ／ライトミール"
+        },
+        {
+          "category_id": "210",
+          "image": "/gusto/menu/json/category/210.webp",
+          "name": "お得なセット／単品ライス"
+        },
+        {
+          "category_id": "971",
+          "image": "/gusto/menu/json/category/971.webp",
+          "name": "トッピング"
+        }
+      ]
+    },
+    {
+      "menu_type_id": "41",
+      "menu_type": "ハッピーアワー",
+      "offer_time": "平日10:30～18:00限定（土・日・祝を除く）",
+      "offer_note": "店舗により内容・価格が異なる場合がございます。(販売していない店舗もございます。）<li>20歳未満のお客様へのアルコールの販売はお断りいたします。<li>お車・自転車等を運転されるお客様へのアルコールの販売はお断りいたします。",
+      "category_list": [
+        {
+          "category_id": "260",
+          "image": "/gusto/menu/json/category/260.webp",
+          "name": "ハッピーアワー"
+        }
+      ]
+    },
+    {
+      "menu_type_id": "40",
+      "menu_type": "アルコール／サラダ／小さなおかず／スープ",
+      "offer_time": "10:30～",
+      "offer_note": "店舗により内容・価格が異なる場合がございます。(販売していない店舗もございます。）<li>22時以降のご注文には、深夜料金として10％加算させていただきます。",
+      "category_list": [
+        {
+          "category_id": "220",
+          "image": "/gusto/menu/json/category/220.webp",
+          "name": "アルコール"
+        },
+        {
+          "category_id": "120",
+          "image": "/gusto/menu/json/category/120.webp",
+          "name": "小さなおかず"
+        },
+        {
+          "category_id": "130",
+          "image": "/gusto/menu/json/category/130.webp",
+          "name": "サラダ／スープ"
+        }
+      ]
+    },
+    {
+      "menu_type_id": "60",
+      "menu_type": "デザート／ドリンク",
+      "offer_time": "10:30～",
+      "offer_note": "一部店舗ではソフトクリームをバニラアイスで提供しています。<li>店舗により内容・価格・販売時間が異なる場合がございます。(販売していない店舗もございます。）<li>22時以降のご注文には、深夜料金として10％加算させていただきます。",
+      "category_list": [
+        {
+          "category_id": "200",
+          "image": "/gusto/menu/json/category/200.webp",
+          "name": "サンデー／ゼリー"
+        },
+        {
+          "category_id": "205",
+          "image": "/gusto/menu/json/category/205.webp",
+          "name": "パンケーキ／ミニデザート"
+        },
+        {
+          "category_id": "240",
+          "image": "/gusto/menu/json/category/240.webp",
+          "name": "ドリンク"
+        },
+        {
+          "category_id": "972",
+          "image": "/gusto/menu/json/category/972.webp",
+          "name": "デザート／トッピング"
+        }
+      ]
+    },
+    {
+      "menu_type_id": "80",
+      "menu_type": "お子様／ジュニアメニュー",
+      "offer_time": "10:30～",
+      "offer_note": "店舗により内容・価格が異なる場合がございます。(販売していない店舗もございます。）<li>22時以降のご注文には、深夜料金として10％加算させていただきます。",
+      "category_list": [
+        {
+          "category_id": "270",
+          "image": "/gusto/menu/json/category/270.webp",
+          "name": "キッズ／お子様メニュー"
+        },
+        {
+          "category_id": "280",
+          "image": "/gusto/menu/json/category/280.webp",
+          "name": "低アレルゲンメニュー"
+        },
+        {
+          "category_id": "284",
+          "image": "/gusto/menu/json/category/284.webp",
+          "name": "ラッキーセット"
+        },
+        {
+          "category_id": "973",
+          "image": "/gusto/menu/json/category/973.webp",
+          "name": "お子様メニュー／トッピング"
+        }
+      ]
+    },
+    {
+      "menu_type_id": "108",
+      "menu_type": "ランチ",
+      "offer_time": "10:30～",
+      "offer_note": "店舗により内容・価格が異なる場合がございます。(販売していない店舗もございます。）<li>22時以降のご注文には、深夜料金として10％加算させていただきます。",
+      "category_list": [
+        {
+          "category_id": "290",
+          "image": "/gusto/menu/json/category/290.webp",
+          "name": "ランチ／日替わり／グリル／ライトミール"
+        },
+        {
+          "category_id": "292",
+          "image": "/gusto/menu/json/category/292.webp",
+          "name": "ランチ特別価格"
+        },
+        {
+          "category_id": "291",
+          "image": "/gusto/menu/json/category/291.webp",
+          "name": "ランチセットドリンクバー"
+        }
+      ]
+    },
+    {
+      "menu_type_id": "200",
+      "menu_type": "モーニング",
+      "offer_time": "OPEN～10:30　店舗により内容・価格・販売時間が異なる場合がございます。(販売していない店舗もございます。)",
+      "offer_note": "店舗により内容・価格・販売時間が異なる場合がございます。(販売していない店舗もございます。）<li>20歳未満のお客様へのアルコールの販売はお断りいたします。<li>お車・自転車等を運転されるお客様へのアルコールの販売はお断りいたします。",
+      "category_list": [
+        {
+          "category_id": "400",
+          "image": "/gusto/menu/json/category/400.webp",
+          "name": "洋風モーニング"
+        },
+        {
+          "category_id": "390",
+          "image": "/gusto/menu/json/category/390.webp",
+          "name": "和風モーニング"
+        },
+        {
+          "category_id": "410",
+          "image": "/gusto/menu/json/category/410.webp",
+          "name": "単品／お子さま"
+        },
+        {
+          "category_id": "420",
+          "image": "/gusto/menu/json/category/420.webp",
+          "name": "追加"
+        },
+        {
+          "category_id": "430",
+          "image": "/gusto/menu/json/category/430.webp",
+          "name": "デザート／ドリンク"
+        }
+      ]
+    }
+  ]
 }
