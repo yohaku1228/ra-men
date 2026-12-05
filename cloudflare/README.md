@@ -47,6 +47,7 @@ $menuDatabase = $dbList | Where-Object name -eq 'family-menu-db' | Select-Object
 node .\scripts\configure.mjs $menuDatabase.uuid
 npx --no-install wrangler d1 execute family-menu-db --config .\worker\wrangler.toml --remote --file .\schema.sql --yes
 npx --no-install wrangler d1 execute family-menu-db --config .\worker\wrangler.toml --remote --file .\seed.sql --yes
+npx --no-install wrangler d1 execute family-menu-db --config .\worker\wrangler.toml --remote --file .\extra-stores.sql --yes
 npx --no-install wrangler deploy --config .\worker\wrangler.toml
 node --input-type=module -e "import fs from 'node:fs';import crypto from 'node:crypto';if(!fs.existsSync('admin-key.txt'))fs.writeFileSync('admin-key.txt',crypto.randomBytes(32).toString('base64url'));"
 Get-Content -Raw .\admin-key.txt | npx --no-install wrangler secret put ADMIN_KEY --config .\worker\wrangler.toml
@@ -155,3 +156,11 @@ Cronは毎週日曜日09:00 JST。次回実行後の結果は`refresh.ps1`の履
 - https://developers.cloudflare.com/workers/configuration/cron-triggers/
 - https://developers.cloudflare.com/d1/worker-api/d1-database/
 - https://developers.cloudflare.com/pages/functions/pricing/
+
+## 追加店舗（2026年12月5日）
+
+現在は16店舗です。丸亀製麺 天童店（公式税込参考価格・サイズ別60件）、はなまるうどん イオンモール天童店（公式税込参考価格・サイズ別42件）、吉野家（はなまるうどん×吉野家 天童南店）を追加しました。
+
+吉野家の天童南店は公式案内で「通常の吉野家とはメニュー・価格が異なる」とされているため、未確認の全国価格を当てはめず、店舗情報と確認用リンクを掲載しています。店舗別の確定価格はまだ収録していません。
+
+追加店舗用データはextra-stores.json / extra-stores.sqlです。新規構築時はseed.sqlの直後にextra-stores.sqlを適用してください。deploy.ps1はこの手順にも対応しています。丸亀・はなまるは定期更新の巡回対象です。

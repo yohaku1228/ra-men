@@ -18,6 +18,11 @@ const adapters = {
  suisya: { card: '.rmp-card', name: 'h3', price: '.rmp-price', taxed: true },
 };
 export async function extractHtml(html, storeId, sourceUrl) {
+  if (storeId === 'marugame') return { items: marugameItems(html, sourceUrl), links: [] };
+  if (storeId === 'hanamaru') {
+    const links = [...new Set([...html.matchAll(/href=["']([^"']+\.html)["']/g)].map(m => new URL(m[1], sourceUrl).href).filter(url => /^https:\/\/www\.hanamaruudon\.com\/menu\/\d[^/]*\.html$/.test(url)))];
+    return { items: await hanamaruItems(html, sourceUrl), links };
+  }
   const config = adapters[storeId];
   const links = [];
   let current = null;
@@ -43,6 +48,47 @@ export async function extractHtml(html, storeId, sourceUrl) {
   }
   return { items, links: [...new Set(links)] };
 }
+
+export function marugameItems(html, sourceUrl) {
+  const script = html.match(/<script[^>]*id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+  if (!script) return [];
+  const data = JSON.parse(script[1]);
+  return (data.props?.pageProps?.menus?.shop ?? []).flatMap(row => {
+    if (!row.name || !row.price || row.price_notes) return [];
+    return [['regular','並'],['large','大'],['xlarge','得']].flatMap(([key, size]) => {
+      const price = row.price[key];
+      return Number.isInteger(price) && price > 0 ? [{ name: row.name + '（' + size + '）', price, category: 'うどん', image: row.image?.url ?? '', sourceUrl }] : [];
+    });
+  });
+}
+export async function hanamaruItems(html, sourceUrl) {
+  if (html.includes('menusingle-top__title')) {
+    let name = '', image = '', variant = null; const rows = [];
+    const rewrite = new HTMLRewriter().on('.menusingle-top__title', { text(t) { name += t.text; } })
+      .on('.menusingle-top__img img', { element(e) { const src = e.getAttribute('src'); if (src) image = new URL(src, sourceUrl).href; } })
+      .on('.menusingle-top__info__size', { element(e) { const row = { size:'', price:'' }; variant = row; e.onEndTag(() => rows.push(row)); } })
+      .on('.menusingle-top__info__size-icon', { text(t) { if (variant) variant.size += t.text; } })
+      .on('.menusingle-top__info__size-text', { text(t) { if (variant) variant.price += t.text; } });
+    await rewrite.transform(new Response(html)).arrayBuffer();
+    return rows.flatMap(row => { const price = taxPrice(row.price,true); return price !== null && clean(name) ? [{ name:clean(name)+'（'+clean(row.size)+'）',price,category:'うどん',image,sourceUrl }] : []; });
+  }
+  const items = []; let current = null, variant = null;
+  const rewriter = new HTMLRewriter().on('.menu-allstar__list__item', { element(e) {
+    const row = { name: '', image: '', variants: [] }; current = row;
+    e.onEndTag(() => { for (const v of row.variants) {
+      const price = taxPrice(v.price, true);
+      if (row.name.trim() && price !== null) items.push({ name: clean(row.name) + (v.size.trim() ? '（' + clean(v.size) + '）' : ''), price, category: 'うどん・サイド', image: row.image, sourceUrl });
+    } current = null; });
+  }}).on('.menu-allstar__list__name', { text(t) { if (current) current.name += t.text; } })
+    .on('.menu-allstar__list__item img', { element(e) { if (current && !current.image) { const src = e.getAttribute('src'); if (src) current.image = new URL(src, sourceUrl).href; } } })
+    .on('.menu-allstar__list__item .menu-allstar__list__price li, .menu-allstar__list__item .menu-limited__price li', { element(e) {
+      const row = { size: '', price: '' }; variant = row; const parent = current; e.onEndTag(() => { if (parent) parent.variants.push(row); variant = null; });
+    } })
+    .on('.menu-allstar__list__item .menu-allstar__list__price li i, .menu-allstar__list__item .menu-limited__price li i', { text(t) { if (variant) variant.size += t.text; } })
+    .on('.menu-allstar__list__item .menu-allstar__list__price li span, .menu-allstar__list__item .menu-limited__price li span', { text(t) { if (variant) variant.price += t.text; } });
+  await rewriter.transform(new Response(html)).arrayBuffer();
+  return items;
+}
 export function validateSnapshot(oldItems, incoming) {
   const map = new Map(), conflicts = new Set();
   for (const row of incoming) {
@@ -66,9 +112,10 @@ export function followLinks(storeId, links, root) {
     cocos: /\/menu\/(?:grand\/[a-z]+\/?|kids\/)$/,
     marugen: /\/menu\/(?:ramen|side|set|kids|drink)\/?$/,
     yamaoka: /\/menus\/yamaokaya\/(?:regular|side|topping|set|std|limited)\/?$/,
+    hanamaru: /\/menu\/\d[^/]*\.html$/,
   };
   const pattern = patterns[storeId];
-  return pattern ? links.filter(link => link !== root && pattern.test(new URL(link).pathname)).slice(0, 15) : [];
+  return pattern ? links.filter(link => link !== root && pattern.test(new URL(link).pathname)).slice(0, storeId === 'hanamaru' ? 16 : 15) : [];
 }
 
 export async function staminaPlans(html) {

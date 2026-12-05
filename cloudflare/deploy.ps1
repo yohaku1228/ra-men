@@ -27,6 +27,7 @@ Invoke-Wrangler d1 execute family-menu-db --config worker/wrangler.toml --remote
 if (-not (Test-Path -LiteralPath admin-key.txt)) {
   node --input-type=module -e "import fs from 'node:fs';import crypto from 'node:crypto';fs.writeFileSync('admin-key.txt',crypto.randomBytes(32).toString('base64url'));"
 }
+Invoke-Wrangler d1 execute family-menu-db --config worker/wrangler.toml --remote --file extra-stores.sql --yes
 Invoke-Wrangler deploy --config worker/wrangler.toml
 if ($script:UsePnpm) { Get-Content -Raw -LiteralPath admin-key.txt | pnpm exec wrangler secret put ADMIN_KEY --config worker/wrangler.toml }
 else { Get-Content -Raw -LiteralPath admin-key.txt | npx.cmd --no-install wrangler secret put ADMIN_KEY --config worker/wrangler.toml }
