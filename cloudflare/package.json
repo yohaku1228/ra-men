@@ -1,0 +1,16 @@
+{
+  "name": "family-menu-cloudflare",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "dev": "wrangler dev --config worker/wrangler.toml",
+    "deploy": "powershell -NoProfile -ExecutionPolicy Bypass -File ./deploy.ps1"
+  },
+  "devDependencies": {
+    "miniflare": "4.20260515.0",
+    "playwright": "1.62.1",
+    "wrangler": "4.92.0"
+  }
+}

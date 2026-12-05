@@ -1,0 +1,18 @@
+name = "family-menu-api"
+main = "index.mjs"
+compatibility_date = "2026-05-01"
+workers_dev = true
+
+[triggers]
+# Sunday 00:00 UTC = Sunday 09:00 JST. SUN avoids weekday-number ambiguity.
+crons = ["0 0 * * SUN"]
+
+[vars]
+ALLOWED_ORIGIN = "https://family-menu-yamagata.pages.dev"
+
+# deploy.ps1 adds the actual D1 binding after creating/finding the database.
+
+[[d1_databases]]
+binding = "DB"
+database_name = "family-menu-db"
+database_id = "a951f50e-ac26-4c1d-bb0a-bf7f027ef5e3"

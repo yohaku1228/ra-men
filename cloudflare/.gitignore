@@ -1,0 +1,8 @@
+node_modules/
+.wrangler/
+dist/
+*.zip
+.dev.vars
+admin-key.txt
+worker/wrangler.deploy.toml
+test-results/
